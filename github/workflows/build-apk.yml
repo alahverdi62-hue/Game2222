@@ -1,0 +1,36 @@
+org.gradle.jvmargs=-Xmx2048m -Dfile.encoding=UTF-8
+android.useAndroidX=true
+android.nonTransitiveRClass=true
+
+# ستاره‌های جادویی — ساخت فایل APK
+
+این یک پروژه‌ی کامل Android Studio است (پوسته‌ی WebView تمام‌صفحه و کاملاً آفلاین؛ بدون Capacitor و بدون نیاز به npm).
+بازی در `app/src/main/assets/index.html` است (فونت، آیکون‌ها، صداها و موسیقی داخل خود فایل هستند).
+
+## ساخت APK (۵ مرحله)
+1. Android Studio را نصب کنید (رایگان): https://developer.android.com/studio
+2. `File ▸ Open` و همین پوشه را انتخاب کنید و صبر کنید Gradle همگام شود (بار اول اینترنت لازم است).
+3. برای تست: دکمه‌ی Run ▶ با گوشی یا شبیه‌ساز.
+4. برای فایل APK: `Build ▸ Build Bundle(s) / APK(s) ▸ Build APK(s)`
+   خروجی: `app/build/outputs/apk/debug/app-debug.apk` (روی هر گوشی اندروید نصب می‌شود).
+5. برای انتشار در مارکت‌ها: `Build ▸ Generate Signed Bundle / APK` و کلید امضای خودتان.
+
+## ویژگی‌ها
+- تمام‌صفحه‌ی واقعی (بدون نوار وضعیت و دکمه‌های پایین)، روشن‌ماندن صفحه، هر دو جهت صفحه.
+- دکمه‌ی بازگشت اندروید با بازی هماهنگ است؛ در صفحه‌ی خانه از برنامه خارج می‌شود.
+- پیشرفت در LocalStorage ذخیره می‌شود و هنگام رفتن به پس‌زمینه هم ذخیره می‌شود.
+- لینک طراح (بله: @nexoraaa) در برنامه‌ی «بله» یا مرورگر باز می‌شود. هیچ permission ای لازم نیست.
+- آیکون برنامه در `app/src/main/res/mipmap-*` و نسخه‌ی بزرگ در `resources/`.
+
+## به‌روزرسانی بازی
+فایل جدید `index.html` را جایگزین `app/src/main/assets/index.html` کنید و دوباره Build بگیرید
+(برای نسخه‌ی جدید، `versionCode` را در `app/build.gradle` بالا ببرید).
+
+طراح و سازنده: علی اله وردی — بله: @nexoraaa
+
+pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
+dependencyResolutionManagement { repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS); repositories { google(); mavenCentral() } }
+rootProject.name = "SetarehaJadooyi"
+include ':app'
+
+plugins { id 'com.android.application' version '8.5.2' apply false }

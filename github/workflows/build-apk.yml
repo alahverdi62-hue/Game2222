@@ -1,36 +1,221 @@
-org.gradle.jvmargs=-Xmx2048m -Dfile.encoding=UTF-8
-android.useAndroidX=true
-android.nonTransitiveRClass=true
+The version of this file is not compatible with the version of Windows you're running. Check your computer's system information to see whether you need an x86 (32-bit) or x64 (64-bit) version of the program, and then contact the software publisher.
+برنامه PhotoMigration32.exe هنگام اجرا خطای زیر را نمایش می‌دهد:
+Entry Point Not Found
+The procedure entry point K32EnumProcessModules could not be located in the dynamic link library KERNEL32.dll
+احتمالاً مشکل مربوط به ناسازگاری APIهای استفاده‌شده با نسخه ویندوز مقصد است.
+لطفاً سورس پروژه را بررسی کن و موارد زیر را انجام بده:
+1. تمام وابستگی‌های Native و DLLهای مورد استفاده را بررسی کن و مشخص کن کدام‌یک به K32EnumProcessModules وابسته است.
+2. در صورت استفاده از این تابع، برای سازگاری با ویندوزهای قدیمی‌تر از API جایگزین EnumProcessModules در PSAPI.dll استفاده کن.
+3. در صورت نیاز، از LoadLibrary و GetProcAddress برای تشخیص وجود تابع و انتخاب روش جایگزین استفاده کن.
+4. از APIهایی که فقط در ویندوزهای جدید وجود دارند، بدون بررسی سازگاری استفاده نکن.
+5. تمام DLLهای وابسته به برنامه را بررسی کن تا همین خطا در کتابخانه دیگری تکرار نشود.
+6. نسخه نهایی را با تنظیمات سازگار با نسخه ویندوز مقصد مجدداً Build کن.
+7. خروجی EXE و تمام وابستگی‌های لازم را در یک پوشه مستقل تحویل بده.
+مهم: صرفاً تغییر نام DLL یا کپی کردن KERNEL32.dll از ویندوز دیگر راه‌حل قابل قبول نیست.
+    Windows Server 2008 ویندوز
+هست
+@zhivaankids
+وضعیت درس خوندن پسرا
+🆔 @GizmizTel 💯
+این شما و این معروف‌ترین وانتیِ این روزهای ایران:
+پاشو بی‌عاوووووووووو
+🆔 @GizmizTel 💯
+@moblearsin
+♦️ آدرس منتسب به جزیره جفری اپستین در انیمیشن باب‌اسفنجی؛ از شباهت آدرس تا نماد چشم جهان‌بین!
+🇮🇷✊ @AkhbareFori | khabarfoori.com
+🔸خط قرمز اعتماد؛ سازوکار تأیید دستورات پس از سقوط کانال رسمی
+هنگامی که سامانه‌های ارتباطی یک مرکز حساس هک می‌شوند، پیام‌های اضطراری می‌توانند فریب‌هایی برای انحراف نیروها باشند. در این شرایط، اعتماد به پیام‌های همان بستر خطرناک است و امنیت تنها با «تأییدیه خارج از شبکه» برقرار می‌شود؛ یعنی برای اجرای دستورات حیاتی (مانند باز کردن گیت‌ها یا ایزوله‌سازی اتاق سرور)، مأموران باید صحت دستور را از طریق یک مسیر مستقل و آفلاین (مانند خطوط تلفن مستقیم یا کدهای رمز کاغذی) راستی‌آزمایی کنند.
+یک نمونه واقعی و برجسته از این شگرد در حوزه امنیتی، عملیات سایبری در «حمله هوایی اسرائیل به رآکتور هسته‌ای الکبر سوریه» (عملیات باغ میوه / Operation Orchard) در سال ۲۰۰۷ بود؛ جایی که مهاجمان پیش از نفوذ جنگنده‌ها، وارد شبکه مخابراتی و سامانه‌های کنترل و فرماندهی پدافند هوایی ارتش سوریه شدند و داده‌های راداری و ارتباطی را به طور کامل دستکاری کردند. از آنجا که سامانه‌های ارتباطی فاقد سازوکار اعتبارسنجی مستقل خارج از شبکه یا کدهای وضعیت اضطراری برای اعلام نقض سامانه بودند، اپراتورهای پدافند پیام‌های ارسالی تحریف‌شده از سوی سیستم را رسمی تلقی کردند و آسمان را کاملاً امن و خالی گزارش دادند؛ غفلتی فاجعه‌بار که موجب شد جنگنده‌ها بدون شلیک حتی یک موشک پدافندی، تأسیسات را نابود کرده و بازگردند.
+🇮🇷 متسا | مرجع ترویج سواد امنیتی
+#امنیت_سایبری
+#پدافند_سایبری
+#جنگ_الکترونیک
+@matsa_ir
+نقش تو: تحلیل‌گر نیازمندی و معمار نرم‌افزار.
+من یک سامانه ASP.NET/SQL Server برای حوزه [نام حوزه کاری خودتان را بنویسید]
+در حال ساخت هستم. در ادامه فهرست کامل امکانات یک سامانه مشابه قدیمی (ASP
+کلاسیک) را می‌آورم که به‌عنوان الگوی مرجع عملکردی استفاده می‌شود، نه الگوی
+فنی یا امنیتی.
 
-# ستاره‌های جادویی — ساخت فایل APK
 
-این یک پروژه‌ی کامل Android Studio است (پوسته‌ی WebView تمام‌صفحه و کاملاً آفلاین؛ بدون Capacitor و بدون نیاز به npm).
-بازی در `app/src/main/assets/index.html` است (فونت، آیکون‌ها، صداها و موسیقی داخل خود فایل هستند).
 
-## ساخت APK (۵ مرحله)
-1. Android Studio را نصب کنید (رایگان): https://developer.android.com/studio
-2. `File ▸ Open` و همین پوشه را انتخاب کنید و صبر کنید Gradle همگام شود (بار اول اینترنت لازم است).
-3. برای تست: دکمه‌ی Run ▶ با گوشی یا شبیه‌ساز.
-4. برای فایل APK: `Build ▸ Build Bundle(s) / APK(s) ▸ Build APK(s)`
-   خروجی: `app/build/outputs/apk/debug/app-debug.apk` (روی هر گوشی اندروید نصب می‌شود).
-5. برای انتشار در مارکت‌ها: `Build ▸ Generate Signed Bundle / APK` و کلید امضای خودتان.
+1. احراز هویت و امنیت
+ورود با نام‌کاربری/رمز + تصویر کپچا (Login.asp, captcha.asp)
+تغییر رمز عبور (اجباری در ورود اول و اختیاری بعداً)
+مدیریت کاربران: ایجاد، ویرایش، سطح دسترسی، غیرفعال‌سازی (admin.asp, adminEdit.asp)
+تعیین ساعات مجاز دسترسی برای هر کاربر (TimeAccess.asp)
+تعیین مجوز دیدن مراکز/واحدها به تفکیک کاربر (AreaAccess.asp)
+ثبت و گزارش ورود/خروج کاربران و ورود اشتباه (ActiveUsers.asp, accessLog.html)
+دسترسی مبتنی بر رشته بیتی برای هر عملکرد (مشاهده/افزودن/ویرایش/حذف)
+۲. پرونده پرسنلی (هسته اصلی سامانه)
+ثبت اطلاعات پایه: هویتی، تماس، آدرس، عکس (Declare.asp, frm_baseInformation*.asp)
+کد ملی، شماره پرسنلی، وضعیت استخدام، نوع استخدام
+مشخصات ظاهری: رنگ مو/چشم/چهره، گروه خون، قد
+تحصیلات: مقطع، رشته، محل تحصیل (frm_Edjucation.asp و مشتقات)
+وضعیت تأهل، خانواده و بستگان (Attach_Marreid.asp, Attach_Parents.asp, Attach_Friends.asp)
+سوابق شغلی و همکاری (داخلی/خارجی/دولتی/خصوصی) (Attach_SabegheJob.asp و مشتقات)
+زبان‌های خارجی، مهارت‌ها، آموزش‌های گذرانده‌شده
+خودرو و وسایل نقلیه (Attach_cars.asp)
+گذرنامه و وضعیت ممنوع‌الخروجی (frmpassport*.asp)
+خدمت نظام وظیفه/سربازی (Attach_Soldures.asp)
+سهام شرکت‌ها (Attach_Saham.asp)
+تاریخچه کامل تغییرات هر پرونده (history.asp, historyR.asp, historyU.asp)
+۳. گردش‌کار اداری و کارتابل‌ها
+کارتابل کلی، کارتابل رئیس اداره، معاون اداره، معاون کل (kartabl1.asp تا kartablS.asp)
+کارتابل انتصابات (فعال/عودت‌داده‌شده/لغوشده) (entesab.asp, entesabok.asp)
+کمیسیون نقل و انتقالات (frmKomsionP*.asp, Komsionprint.asp)
+انتقال کارکنان در ۶ مرحله تعریف‌شده (enteghal1.asp تا enteghal6.asp)
+درخواست و تأیید انتصاب، با چند سطح تأیید
+جانشین‌پروری (frm_janeshin.asp)
+کارتابل ستاد خبری (دریافت و ارجاع خبر/گزارش)
+۴. مدیریت پرونده فیزیکی و الکترونیکی
+درخواست پرونده فیزیکی از بایگانی مرکزی (RequestFile.asp)
+درخواست مطالعه الکترونیکی پرونده (RequestFileElec.asp)
+تحویل پرونده (معمولی/به‌دستور) و ثبت گیرنده/تحویل‌گیرنده
+استعلام وضعیت پرونده (در دسترس/خارج‌شده/نزد چه کسی) (StateFile.asp)
+ثبت پرونده‌های اسکن‌شده و خارج‌شده
+بایگانی مکاتبات (baygani_mokatebat.asp)
+۵. پیام‌رسانی داخلی
+پیام خصوصی و عمومی بین کاربران (privatemsg.asp, publicmsg.asp, sendpublic.asp)
+اعلان و هشدار (alarm.asp)
+ارسال و دریافت نامه با فرستنده/گیرنده مشخص (T_Sender.asp, Sender.asp)
+۶. جستجو
+جستجوی ساده و سریع پرسنل (searchquick.asp, searchPersonel.asp)
+جستجوی پیشرفته با چند فیلتر هم‌زمان (searchpersonelResult.asp)
+جستجوی نامه‌ها و پرونده‌های ثبت‌شده (MailFileSearch.asp)
+جستجو بر اساس عکس (searchPictuer.asp)
+۷. گزارش‌گیری (حدود ۱۰۰ گزارش از پیش‌ساخته)
+گزارش جامع و کلی پرسنل با فیلتر دلخواه (TotalReport.asp, REPORT_JAME.asp)
+گزارش آماری تحصیلات، سن، جنسیت، نوع استخدام
+گزارش ماندگاری در پست سازمانی
+گزارش تخلفات اداری و موضوعی (reportmozotakhalof.asp)
+گزارش سفرهای خارجی (تفکیک کشور/استان) (reportsafar.asp, reportmaxsafar.asp)
+گزارش گواهی اشتغال به کار
+گزارش فیلدهای پرنشده (کنترل کیفیت داده) (reportN.asp)
+گزارش عدم تطبیق بندهای تعرفه
+گزارش تغییر نام خانوادگی، تعدد زوجین (شناسایی الگوهای تکراری در داده)
+چاپ گزارش با قالب رسمی (سربرگ، امضا) (printtoword.asp)
+۸. داشبورد و نمودار
+نمودار ترکیب مدرک تحصیلی و رده سنی (amCharts)
+شمارش و KPI کلی پرسنل در صفحه اصلی (dashboard.asp)
+چارت سازمانی تعاملی (GoJS) (FlowChart.asp)
+۹. خروجی و اشتراک‌گذاری داده
+خروجی Excel از نتایج جستجو و گزارش‌ها (converttoexl.asp, converttoexl2.asp)
+خروجی Word برای چاپ رسمی (printtoword.asp)
+چاپ مستقیم فرم‌ها و لیست‌ها (print1.asp تا print5.asp)
+پیوست و آپلود فایل (با کامپوننت aspUploader) برای اسکن مدارک
+۱۰. جداول پایه و کدینگ (تنظیمات سیستم)
+استان، شهر، کشور (country.asp, city.asp)
+پست سازمانی و رده شغلی (codingsazman.asp)
+عنوان شغل، نوع استخدام، مقطع و رشته تحصیلی
+مرکز/واحد سازمانی (branch.asp)
+دین، مذهب، ملیت، قومیت، گروه خون
+نسبت‌های خانوادگی (درجه ۱ و ۲)
+۱۱. نقشه سایت و راهنما
+نقشه کامل سایت برای دسترسی سریع (sitemap.asp)
 
-## ویژگی‌ها
-- تمام‌صفحه‌ی واقعی (بدون نوار وضعیت و دکمه‌های پایین)، روشن‌ماندن صفحه، هر دو جهت صفحه.
-- دکمه‌ی بازگشت اندروید با بازی هماهنگ است؛ در صفحه‌ی خانه از برنامه خارج می‌شود.
-- پیشرفت در LocalStorage ذخیره می‌شود و هنگام رفتن به پس‌زمینه هم ذخیره می‌شود.
-- لینک طراح (بله: @nexoraaa) در برنامه‌ی «بله» یا مرورگر باز می‌شود. هیچ permission ای لازم نیست.
-- آیکون برنامه در `app/src/main/res/mipmap-*` و نسخه‌ی بزرگ در `resources/`.
-
-## به‌روزرسانی بازی
-فایل جدید `index.html` را جایگزین `app/src/main/assets/index.html` کنید و دوباره Build بگیرید
-(برای نسخه‌ی جدید، `versionCode` را در `app/build.gradle` بالا ببرید).
-
-طراح و سازنده: علی اله وردی — بله: @nexoraaa
-
-pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
-dependencyResolutionManagement { repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS); repositories { google(); mavenCentral() } }
-rootProject.name = "SetarehaJadooyi"
-include ':app'
-
-plugins { id 'com.android.application' version '8.5.2' apply false }
+کارهایی که از تو می‌خواهم:
+۱. این فهرست را با امکانات فعلی سامانه من مقایسه کن و
+مواردی که با  الویت بالا هست را انجام بده
+۲. برای هر امکانِ «گردش‌کار» و «گزارش‌ساز» و «ردیابی پرونده»، نسخه مدرن و بهتر آن را با معماری همین سانمانه  پیشنهاد بده (نه کپی مستقیم) نام و موارد با موارد فوق متفاوت و بهتر باشه
+۳. فهرست فیلدهای که در سامانه مرجع وجود دارد دین، قومیت، گرایش
+   سیاسی، سوابق بستگان و حرفه‌ای (مثل تعارض منافع یا مشاغل حساس با
+   مبنای قانونی) را بکار ببر
+بعد از 18 سال مادر و پسر در آغوش همدیگر❤️
+مربوط به این پست
+🆔 @GizmizTel 💯
+امیر محمدم پیر شد ولی عمو پورنگ نه😄
+بالاخره بعد از ۲۰ سال از عموپورنگ جدا شده. ظاهرا دلخوری هم پیش اومده
+🆔 @GizmizTel 💯
+♦️یه فرد خارجی با ساده‌ترین وسایل، سازه‌ای طراحی کرده که دقیقاً مثل مرد عنکبوتی امکان تاراندازی داره! 🕷️
+🔹این ویدیو در اینستاگرام حدود ۷۰ میلیون بازدید گرفته! 
+🇮🇷✊ @AkhbareFori | khabarfoori.com
+فکر کردید احداث استخر های کشاورزی فقط به همین راحتیه؟ نه جانم، بعضی وقتا هم وسطِ پروژه این اتفاقای پیش‌بینی‌نشده می‌افته😂
++ یعنی موسیقی متن باید اسکار بگیره🤣
+شیلنگ❌   خط استوا✅
+🆔 @GizmizTel 💯
+چه حس خوبی دارن این خانواده❤️
+چقدر تربیت دینی انسان ها را زیبا و محبوب میکنه. درود خداوند بر دوستداران حضرت فاطمه الزهرا(س)
+🆔 @GizmizTel 💯
+🎬 دوربین مخفی: 
+🔹این قسمت : کولی گرفتن
+🇮🇷 متسا | مرجع ترویج سواد امنیتی
+#دوربین_مخفی
+#مهندسی_اجتماعی
+#پوشش_جاسوسی
+#کولی_گرفتن
+@matsa_ir
+♦️مجموعه کارفرما کیه؟!
+قسمت اول:
+🔷️ می‌دونی چرا باید حواست به بعضی از این تبلیغات درآمد دلاری باشه؟
+🇮🇷 متسا | مرجع ترویج سواد امنیتی
+#کارفرما_کیه
+#درآمد_دلاری 
+#موساد
+#امنیت_ملی
+@matsa_ir
+🔻پدیده خطرناک منابع انسانی
+🔖استعفای خاموش
+🇮🇷 متسا | مرجع ترویج سواد امنیتی
+#امنیت_سازمانی
+#استعفای_خاموش
+@matsa_ir
+♦️مجموعه کارفرما کیه؟!
+قسمت دوم:
+🔷️ قبل از کلیک از خودت بپرس کارفرما کیه؟
+🇮🇷 متسا | مرجع ترویج سواد امنیتی
+#کارفرما_کیه
+#درآمد_دلاری 
+#موساد
+#امنیت_ملی
+@matsa_ir
+کادر اسم بنویسید .github/workflows/build-apk.yml
+name: Build APK
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@v3
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.7'
+      - name: Build debug APK
+        run: gradle assembleDebug --no-daemon
+      - uses: actions/upload-artifact@v4
+        with:
+          name: setareha-jadooyi-apk
+          path: app/build/outputs/apk/debug/app-debug.apk
+There was an error committing your changes: A file with the same name already exists. Please choose a different name and try again.
+name: Build APK
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@v3
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.7'
+      - name: Build debug APK
+        run: gradle assembleDebug --no-daemon
+      - uses: actions/upload-artifact@v4
+        with:
+          name: setareha-jadooyi-apk
+          path: app/build/outputs/apk/debug/app-debug.apk
